@@ -1,0 +1,10 @@
+# Personal puzzle inputs (not committed)
+*/input.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# macOS
+.DS_Store
